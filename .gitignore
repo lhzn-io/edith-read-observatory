@@ -1,0 +1,10 @@
+# Ephemeral planning files are kept outside this public repository.
+task.md
+implementation_plan.md
+walkthrough.md
+
+# Editor and OS files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

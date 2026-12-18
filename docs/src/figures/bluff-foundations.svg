@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="400" viewBox="0 0 900 400" role="img" aria-label="Three foundation options side by side. A: tripod with three screw-in earth anchors 0.6 to 0.75 m deep. B: a single mast on a helical ground screw 1.0 to 1.5 m long, 2 in pipe to 1.5 m then 1-1/2 in pipe. C: a single mast in a galvanized sleeve cast into a 300 mm concrete pier 1.1 m deep, below frost depth.">
+<style>
+svg{--bg:#fbfbf2;--ink:#13242e;--mute:#4b5d66;--sea:#bfe3ee;--land:#f1efd9;--land2:#dcd7b4;--sky:#eef7fa;--brown:#a8551b;--route:#d6127e;--pwr:#c07a00;--card:#ffffff;--rule:#d9d6c2;--steel:#7d8d95;--pv:#1d3f73}
+@media (prefers-color-scheme: dark){svg{--bg:#0d1c24;--ink:#e4eef2;--mute:#9fb4bd;--sea:#123544;--land:#1d2a22;--land2:#2a3a2f;--sky:#0f2530;--brown:#e08a4a;--route:#ff5fb0;--pwr:#f2b440;--card:#13303c;--rule:#24424f;--steel:#9fb0b8;--pv:#4d7fc4}}
+
+
+.fig{background:var(--card);border:1px solid var(--rule);border-radius:6px;padding:10px;margin-top:10px}
+
+
+svg text{font-family:system-ui,sans-serif;fill:var(--ink);font-size:13px;paint-order:stroke;stroke:var(--card);stroke-width:4px}
+svg .t{font-size:14px;font-weight:600}
+svg .h{font-size:15px;font-weight:800}
+svg .m{fill:var(--mute)}
+svg .d{fill:var(--brown);font-weight:600}
+.land{fill:var(--land)}.land2{fill:var(--land2)}.sea{fill:var(--sea)}
+.ink{stroke:var(--ink);fill:none;stroke-width:1.6}
+.thin{stroke:var(--ink);fill:none;stroke-width:1}
+.steel{fill:var(--steel);stroke:var(--ink);stroke-width:1}
+.steelS{stroke:var(--steel);fill:none;stroke-width:5;stroke-linecap:round}
+.dim{stroke:var(--brown);fill:none;stroke-width:1.2}
+.lead{stroke:var(--mute);fill:none;stroke-width:1}
+.sig{stroke:var(--route);fill:none;stroke-width:2.2}
+.sigD{stroke:var(--route);fill:none;stroke-width:2.2;stroke-dasharray:7 5}
+.pwr{stroke:var(--pwr);fill:none;stroke-width:2.6}
+.gnd{stroke:var(--ink);fill:none;stroke-width:1.6;stroke-dasharray:4 3}
+.pv{fill:var(--pv);stroke:var(--ink);stroke-width:1}
+.box{fill:var(--card);stroke:var(--ink);stroke-width:1.4}
+.boxF{fill:var(--land);stroke:var(--ink);stroke-width:1.2}
+.cop{stroke:#b5651d;fill:none;stroke-width:3}
+.sector{fill:var(--route);fill-opacity:.12;stroke:var(--route);stroke-width:1;stroke-dasharray:4 4}
+
+</style>
+<rect width="100%" height="100%" style="fill:var(--card)"/>
+    <rect class="land" x="0" y="240" width="900" height="160"/>
+    <path class="ink" d="M0 240 H900 M300 20 V400 M600 20 V400"/>
+    <!-- A -->
+    <text x="150" y="36" text-anchor="middle" class="h">A. Tripod, earth anchors</text>
+    <text x="150" y="54" text-anchor="middle" class="m">recommended first</text>
+    <rect class="steel" x="146" y="70" width="8" height="170"/>
+    <g class="steelS"><path d="M150 160 L70 240 M150 160 L230 240"/></g>
+    <g class="ink"><path d="M70 240 V320 M230 240 V320"/></g>
+    <g class="thin"><path d="M62 300 l16 -6 M62 312 l16 -6 M222 300 l16 -6 M222 312 l16 -6"/></g>
+    <path class="dim" d="M250 240 V320 M242 240 h16 M242 320 h16"/><text class="d" x="262" y="284">0.6 to</text><text class="d" x="262" y="300">0.75 m</text>
+    <text x="150" y="360" text-anchor="middle">3 hand-turned anchors</text>
+    <text x="150" y="376" text-anchor="middle" class="m">uplift about 570 N per leg</text>
+    <!-- B -->
+    <text x="450" y="36" text-anchor="middle" class="h">B. Ground screw</text>
+    <text x="450" y="54" text-anchor="middle" class="m">permanent, no concrete</text>
+    <rect class="steel" x="446" y="70" width="8" height="80"/>
+    <rect class="steel" x="443" y="150" width="14" height="90"/>
+    <rect class="steel" x="440" y="236" width="20" height="104"/>
+    <g class="thin"><path d="M430 260 L470 268 M430 280 L470 288 M430 300 L470 308 M430 320 L470 328"/></g>
+    <path class="lead" d="M457 160 L520 150"/><text x="524" y="146">1-1/2 in above</text>
+    <path class="lead" d="M457 210 L520 200"/><text x="524" y="196">2 in to 1.5 m</text>
+    <path class="dim" d="M490 240 V340 M482 240 h16 M482 340 h16"/><text class="d" x="500" y="300">1.0 to 1.5 m</text>
+    <text x="450" y="376" text-anchor="middle" class="m">89 MPa at ground in 2 in pipe</text>
+    <!-- C -->
+    <text x="750" y="36" text-anchor="middle" class="h">C. Concrete pier</text>
+    <text x="750" y="54" text-anchor="middle" class="m">permanent, excavation</text>
+    <rect class="steel" x="746" y="70" width="8" height="80"/>
+    <rect class="steel" x="743" y="150" width="14" height="100"/>
+    <rect x="720" y="240" width="60" height="120" style="fill:var(--land2);stroke:var(--ink)"/>
+    <rect x="740" y="236" width="20" height="100" style="fill:none;stroke:var(--ink);stroke-dasharray:3 2"/>
+    <path class="dim" d="M800 240 V360 M792 240 h16 M792 360 h16"/><text class="d" x="810" y="300">1.1 m</text>
+    <path class="dim" d="M720 372 H780"/><text class="d" x="750" y="390" text-anchor="middle">300 mm</text>
+    <text x="712" y="270" class="m" text-anchor="end">below 36 to 42 in</text><text x="712" y="286" class="m" text-anchor="end">frost</text>
+  </svg>

@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" role="img" aria-label="Cross-section from land to Long Island Sound: the shore station in the visitor center with rooftop antennas, and a bluff point with a weather station, a LoRa node and a DIY station; lazy-buoy, the BlueBoat ASV, a wave buoy and the survey boat with its vessel hub on the water; an acoustic receiver on the seabed near Transport Rock; dashed magenta radio links converge on the shore station, which reaches the lab over 5G.">
+<style>
+svg{--bg:#fbfbf2;--ink:#13242e;--mute:#4b5d66;--sea:#bfe3ee;--sea2:#8cc8db;--deep:#5a9fb6;--land:#f1efd9;--land2:#dcd7b4;--sky:#eef7fa;--brown:#a8551b;--route:#d6127e;--card:#ffffff;--rule:#d9d6c2}
+@media (prefers-color-scheme: dark){svg{--bg:#0d1c24;--ink:#e4eef2;--mute:#9fb4bd;--sea:#123544;--sea2:#0b2733;--deep:#071b24;--land:#1d2a22;--land2:#2a3a2f;--sky:#0f2530;--brown:#e08a4a;--route:#ff5fb0;--card:#13303c;--rule:#24424f}}
+
+
+.scene{background:var(--sky)}
+
+svg text{font-family:system-ui,sans-serif;fill:var(--ink);paint-order:stroke;stroke:var(--sky);stroke-width:4px}
+.sky{fill:var(--sky)}.land{fill:var(--land)}.land2{fill:var(--land2)}.sea{fill:var(--sea)}.sea2{fill:var(--sea2)}.deep{fill:var(--deep)}
+.ink{fill:var(--ink)}.inkS{stroke:var(--ink);fill:none;stroke-width:2}.brown{fill:var(--brown)}.brownS{stroke:var(--brown);fill:none;stroke-width:2}
+.yel{fill:#f2c230}.wht{fill:#ffffff}.org{fill:#ff7a1a}.blu{fill:#1b6fd1}.gry{fill:#8a9aa2}
+.link{fill:none;stroke:var(--route);stroke-width:2.4;stroke-dasharray:7 5}
+.wire{fill:none;stroke:var(--route);stroke-width:2.4}
+.badge circle{fill:var(--brown)}.badge text{fill:#fff;stroke:none;font-weight:800;font-size:15px;text-anchor:middle}
+.lab{font-size:14px;font-weight:600}.labs{font-size:13px}
+.zone{font-size:13px;font-weight:800;fill:var(--brown)}
+.plan{background:var(--sea);border:1px solid var(--rule);border-radius:6px;padding:10px}
+
+
+</style>
+<rect width="100%" height="100%" style="fill:var(--sky)"/>
+    <rect class="sky" x="0" y="0" width="1200" height="600"/>
+    <!-- land -->
+    <path class="land2" d="M0 330 L0 600 L520 600 L470 352 Q440 336 400 334 Z"/>
+    <path class="land" d="M0 318 Q200 310 330 322 Q400 328 470 352 L480 360 L0 360 Z"/>
+    <!-- water and seabed -->
+    <rect class="sea" x="470" y="350" width="730" height="250"/>
+    <path class="sea2" d="M470 350 L1200 350 L1200 372 Q900 380 470 362 Z"/>
+    <path class="deep" d="M470 360 Q600 470 760 520 Q900 560 1200 548 L1200 600 L470 600 Z" opacity=".55"/>
+    <path class="land2" d="M476 600 Q560 470 700 520 Q820 562 960 560 L1000 520 Q1030 488 1060 520 L1100 556 Q1150 566 1200 560 L1200 600 Z"/>
+    <path class="brownS" d="M476 600 Q560 470 700 520 Q820 562 960 560 M1000 520 Q1030 488 1060 520 L1100 556" stroke-dasharray="2 5"/>
+
+    <!-- 5 shore station, visitor center -->
+    <path class="land2" d="M60 318 L60 248 L150 206 L240 248 L240 318 Z"/>
+    <path class="ink" d="M48 252 L150 200 L252 252 L246 258 L150 210 L54 258 Z"/>
+    <rect class="wht" x="84" y="270" width="28" height="22" stroke="#13242e"/><rect class="wht" x="188" y="270" width="28" height="22" stroke="#13242e"/>
+    <rect class="org" x="138" y="282" width="24" height="36"/>
+    <line class="inkS" x1="210" y1="226" x2="210" y2="170"/><rect class="ink" x="204" y="166" width="12" height="20" rx="2"/>
+    <path class="link" d="M208 164 Q190 124 150 112"/>
+    <line x1="236" y1="246" x2="236" y2="140" stroke="#8a9aa2" stroke-width="4"/>
+    <line class="inkS" x1="236" y1="140" x2="236" y2="104"/><line class="inkS" x1="226" y1="150" x2="226" y2="120"/><line class="inkS" x1="246" y1="150" x2="246" y2="124"/>
+    <g class="badge"><circle cx="150" cy="240" r="15"/><text x="150" y="245">5</text></g>
+
+    <!-- 6 bluff point -->
+    <line x1="400" y1="330" x2="400" y2="196" stroke="#8a9aa2" stroke-width="5"/>
+    <rect class="wht" x="390" y="178" width="20" height="20" rx="3" stroke="#13242e"/>
+    <path class="ink" d="M386 180 L414 180 L410 172 L390 172 Z"/>
+    <rect class="ink" x="384" y="262" width="32" height="40" rx="3"/>
+    <line class="inkS" x1="412" y1="262" x2="412" y2="228"/>
+    <path class="blu" d="M346 300 L382 286 L382 300 Z"/>
+    <line x1="358" y1="326" x2="358" y2="214" stroke="#8a9aa2" stroke-width="3"/>
+    <rect class="wht" x="351" y="214" width="14" height="4" stroke="#13242e"/><rect class="wht" x="351" y="220" width="14" height="4" stroke="#13242e"/><rect class="wht" x="351" y="226" width="14" height="4" stroke="#13242e"/>
+    <path class="inkS" d="M358 214 L358 204 M350 204 L366 204"/>
+    <g class="badge"><circle cx="440" cy="246" r="15"/><text x="440" y="251">6</text></g>
+    <path class="link" d="M412 228 Q330 196 248 160"/>
+
+    <!-- 4 lazy-buoy -->
+    <path class="yel" d="M572 352 Q600 366 628 352 L622 342 Q600 350 578 342 Z"/>
+    <rect class="yel" x="594" y="296" width="12" height="48"/>
+    <path class="blu" d="M580 306 L620 300 L620 312 L580 318 Z"/>
+    <line class="inkS" x1="600" y1="296" x2="600" y2="262"/>
+    <line class="inkS" x1="600" y1="356" x2="610" y2="560" stroke-dasharray="3 4"/>
+    <g class="badge"><circle cx="642" cy="318" r="15"/><text x="642" y="323">4</text></g>
+    <path class="link" d="M600 262 Q440 170 246 128"/>
+
+    <!-- 2 ASV BlueBoat -->
+    <path class="wht" d="M700 350 L790 350 L780 360 L708 360 Z" stroke="#13242e"/>
+    <rect class="blu" x="722" y="330" width="46" height="18" rx="3"/>
+    <line class="inkS" x1="760" y1="330" x2="760" y2="300"/><rect class="org" x="754" y="292" width="12" height="10"/>
+    <g class="badge"><circle cx="806" cy="322" r="15"/><text x="806" y="327">2</text></g>
+    <path class="link" d="M760 292 Q540 110 246 124"/>
+
+    <!-- 3 wave buoy -->
+    <circle class="yel" cx="890" cy="346" r="22"/>
+    <path class="inkS" d="M868 346 Q890 334 912 346"/>
+    <line class="inkS" x1="890" y1="324" x2="890" y2="306"/>
+    <line class="inkS" x1="890" y1="368" x2="896" y2="555" stroke-dasharray="3 4"/>
+    <g class="badge"><circle cx="928" cy="318" r="15"/><text x="928" y="323">3</text></g>
+    <path class="link" d="M890 306 Q900 200 960 110"/>
+    <g transform="translate(980,74)"><rect class="gry" x="-10" y="-6" width="20" height="12"/><rect class="blu" x="-34" y="-4" width="20" height="8"/><rect class="blu" x="14" y="-4" width="20" height="8"/></g>
+
+    <!-- 1 vessel hub on the survey boat -->
+    <path class="wht" d="M1010 350 L1170 350 L1150 368 L1030 368 Q1012 362 1010 350 Z" stroke="#13242e"/>
+    <rect class="gry" x="1078" y="320" width="34" height="28" rx="3"/>
+    <path class="inkS" d="M1070 300 L1126 300 M1076 300 L1080 330 M1120 300 L1116 330"/>
+    <line class="inkS" x1="1098" y1="300" x2="1098" y2="250"/>
+    <g class="badge"><circle cx="1050" cy="322" r="15"/><text x="1050" y="327">1</text></g>
+    <path class="link" d="M1098 250 Q700 30 246 120"/>
+
+    <!-- 7 acoustic receiver -->
+    <line class="inkS" x1="1012" y1="508" x2="1012" y2="456"/>
+    <circle class="org" cx="1012" cy="452" r="8"/>
+    <rect class="ink" x="1005" y="508" width="14" height="30" rx="4"/>
+    <rect class="brown" x="996" y="536" width="32" height="8"/>
+    <g class="badge"><circle cx="980" cy="520" r="15"/><text x="980" y="525">7</text></g>
+    <!-- labels drawn last so radio links pass under them -->
+    <text class="zone" x="24" y="388">Land</text>
+    <text class="zone" x="1180" y="444" text-anchor="end">Water, Long Island Sound</text>
+    <text class="labs" x="1050" y="470">Transport Rock</text>
+    <text class="lab" x="40" y="104">5G to internet, VPN to the lab</text>
+    <text class="labs" x="256" y="112">VHF, AIS, ADS-B, LoRa antennas</text>
+    <text class="lab" x="150" y="344" text-anchor="middle">Shore station</text>
+    <text class="labs" x="150" y="361" text-anchor="middle">visitor center closet, wall power</text>
+    <text class="lab" x="400" y="160" text-anchor="middle">Bluff point</text>
+    <text class="labs" x="400" y="143" text-anchor="middle">ATMOS 41 Gen 2, LoRa node, DIY station</text>
+    <text class="labs" x="330" y="246" text-anchor="middle">LoRa node, 256 m</text>
+    <text class="lab" x="600" y="390" text-anchor="middle">lazy-buoy</text>
+    <text class="labs" x="600" y="407" text-anchor="middle">DIY, STEM education</text>
+    <text class="lab" x="745" y="390" text-anchor="middle">ASV</text>
+    <text class="labs" x="745" y="407" text-anchor="middle">BlueBoat, Airmar 300WX</text>
+    <text class="labs" x="640" y="214" text-anchor="middle">ASV radio to shore, TBD</text>
+    <text class="lab" x="890" y="390" text-anchor="middle">Wave and current buoy</text>
+    <text class="labs" x="890" y="407" text-anchor="middle">Spotter or similar</text>
+    <text class="labs" x="948" y="70" text-anchor="end">satellite or cellular to the vendor cloud</text>
+    <text class="lab" x="1090" y="390" text-anchor="middle">Vessel hub + WIBL</text>
+    <text class="labs" x="1090" y="407" text-anchor="middle">center-console survey boat</text>
+    <text class="labs" x="760" y="96" text-anchor="middle">LoRa 902.5 MHz and AIS</text>
+    <text class="lab" x="880" y="514" text-anchor="end">Acoustic receiver</text>
+    <text class="labs" x="880" y="531" text-anchor="end">MATOS / ACT; divers download</text>
+  </svg>

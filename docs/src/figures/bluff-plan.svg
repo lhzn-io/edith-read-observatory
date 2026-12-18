@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="560" viewBox="0 0 900 560" role="img" aria-label="Plan view, true north up, 1 m to 60 px. The ATMOS tripod sits 3.5 m north of the bluff crest. A shaded wedge marks the open-water sector from bearing 135 to 180 degrees. Tripod legs point north, 120 and 240 degrees. The panel is on the south face, the enclosure and antenna arm on the north. The DIY station is 2.5 m to the northeast and the ground rod 1.5 m to the northwest. An arrow at bearing 311 degrees points to shore station, 256 m away.">
+<style>
+svg{--bg:#fbfbf2;--ink:#13242e;--mute:#4b5d66;--sea:#bfe3ee;--land:#f1efd9;--land2:#dcd7b4;--sky:#eef7fa;--brown:#a8551b;--route:#d6127e;--pwr:#c07a00;--card:#ffffff;--rule:#d9d6c2;--steel:#7d8d95;--pv:#1d3f73}
+@media (prefers-color-scheme: dark){svg{--bg:#0d1c24;--ink:#e4eef2;--mute:#9fb4bd;--sea:#123544;--land:#1d2a22;--land2:#2a3a2f;--sky:#0f2530;--brown:#e08a4a;--route:#ff5fb0;--pwr:#f2b440;--card:#13303c;--rule:#24424f;--steel:#9fb0b8;--pv:#4d7fc4}}
+
+
+.fig{background:var(--card);border:1px solid var(--rule);border-radius:6px;padding:10px;margin-top:10px}
+
+
+svg text{font-family:system-ui,sans-serif;fill:var(--ink);font-size:13px;paint-order:stroke;stroke:var(--card);stroke-width:4px}
+svg .t{font-size:14px;font-weight:600}
+svg .h{font-size:15px;font-weight:800}
+svg .m{fill:var(--mute)}
+svg .d{fill:var(--brown);font-weight:600}
+.land{fill:var(--land)}.land2{fill:var(--land2)}.sea{fill:var(--sea)}
+.ink{stroke:var(--ink);fill:none;stroke-width:1.6}
+.thin{stroke:var(--ink);fill:none;stroke-width:1}
+.steel{fill:var(--steel);stroke:var(--ink);stroke-width:1}
+.steelS{stroke:var(--steel);fill:none;stroke-width:5;stroke-linecap:round}
+.dim{stroke:var(--brown);fill:none;stroke-width:1.2}
+.lead{stroke:var(--mute);fill:none;stroke-width:1}
+.sig{stroke:var(--route);fill:none;stroke-width:2.2}
+.sigD{stroke:var(--route);fill:none;stroke-width:2.2;stroke-dasharray:7 5}
+.pwr{stroke:var(--pwr);fill:none;stroke-width:2.6}
+.gnd{stroke:var(--ink);fill:none;stroke-width:1.6;stroke-dasharray:4 3}
+.pv{fill:var(--pv);stroke:var(--ink);stroke-width:1}
+.box{fill:var(--card);stroke:var(--ink);stroke-width:1.4}
+.boxF{fill:var(--land);stroke:var(--ink);stroke-width:1.2}
+.cop{stroke:#b5651d;fill:none;stroke-width:3}
+.sector{fill:var(--route);fill-opacity:.12;stroke:var(--route);stroke-width:1;stroke-dasharray:4 4}
+
+</style>
+<rect width="100%" height="100%" style="fill:var(--card)"/>
+    <rect class="land" x="0" y="0" width="900" height="560"/>
+    <path class="sea" d="M0 500 Q240 470 450 478 T900 488 L900 560 L0 560 Z"/>
+    <path class="land2" d="M0 455 Q240 432 450 440 T900 450 L900 488 Q700 476 450 478 Q240 470 0 500 Z"/>
+    <path class="ink" d="M0 455 Q240 432 450 440 T900 450"/>
+    <g class="thin"><path d="M40 451 l-6 14 M90 446 l-6 14 M140 442 l-6 14 M190 439 l-6 14 M240 437 l-6 14 M290 437 l-6 14 M340 438 l-6 14 M390 439 l-6 14 M500 441 l-6 14 M550 443 l-6 14 M600 445 l-6 14 M650 447 l-6 14 M700 448 l-6 14 M750 449 l-6 14 M800 450 l-6 14 M850 450 l-6 14"/></g>
+    <text class="t" x="640" y="430">bluff crest</text>
+    <text class="m" x="640" y="530">Long Island Sound</text>
+    <!-- sector 135 to 180 from (430,230), r=190 -->
+    <path class="sector" d="M430 230 L564.4 364.4 A190 190 0 0 1 430 420 Z"/>
+    <text class="t" x="506" y="402" style="fill:var(--route)">open-water sector, 135° to 180°</text>
+    <!-- setback dim -->
+    <path class="dim" d="M290 230 L290 441 M282 230 h16 M282 441 h16"/>
+    <text class="d" x="282" y="340" text-anchor="end">3.5 m (3 m minimum)</text>
+    <!-- tripod legs r=60 at 0,120,240 -->
+    <g class="steelS"><path d="M430 230 L430 170 M430 230 L482 260 M430 230 L378 260"/></g>
+    <g fill="var(--ink)"><circle cx="430" cy="170" r="5"/><circle cx="482" cy="260" r="5"/><circle cx="378" cy="260" r="5"/></g>
+    <text x="440" y="166">anchor</text>
+    <text x="490" y="276">anchor</text>
+    <text x="318" y="276">anchor</text>
+    <!-- panel south -->
+    <rect class="pv" x="409" y="240" width="42" height="11"/>
+    <!-- box north -->
+    <rect class="box" x="421" y="208" width="18" height="12"/>
+    <!-- antenna arm north 0.5 m -->
+    <path class="ink" d="M430 230 L430 200"/><circle cx="430" cy="200" r="4" fill="var(--route)"/>
+    <!-- mast -->
+    <circle cx="430" cy="230" r="7" fill="var(--steel)" stroke="var(--ink)"/>
+    <path class="lead" d="M452 248 L560 232"/><text x="564" y="232">10 W panel, faces south</text>
+    <path class="lead" d="M439 212 L560 204"/><text x="564" y="206">enclosure and antenna arm, north face</text>
+    <path class="lead" d="M437 232 L560 258"/><text x="564" y="262" class="t">ATMOS 41 Gen 2 on mast</text>
+    <!-- DIY at 45 deg 2.5 m: (536,124) -->
+    <circle cx="536" cy="124" r="6" fill="var(--steel)" stroke="var(--ink)"/>
+    <path class="dim" d="M435 225 L531 129"/>
+    <text class="d" x="492" y="190">2.5 m</text>
+    <path class="sig" d="M536 130 C520 180 470 200 439 212"/>
+    <text class="t" x="548" y="120">DIY STEM station</text>
+    <text class="m" x="548" y="136">head level with the ATMOS</text>
+    <!-- ground rod NW 1.5 m: (366,166) -->
+    <circle cx="366" cy="166" r="5" fill="#b5651d"/>
+    <path class="cop" d="M366 166 L426 225" style="stroke-width:2"/>
+    <text x="356" y="160" text-anchor="end">ground rod</text>
+    <!-- shore station arrow 311 deg -->
+    <path class="sigD" d="M420 221 L230 56"/>
+    <path d="M230 56 l16 4 l-8 8 Z" fill="var(--route)"/>
+    <text class="t" x="120" y="44">to shore station, 256 m at 311°</text>
+    <text class="m" x="120" y="60">LoRa 902.5 MHz</text>
+    <!-- north arrow -->
+    <g transform="translate(820 60)">
+      <path class="ink" d="M0 70 L0 0"/><path d="M0 -4 l-7 16 h14 Z" fill="var(--ink)"/>
+      <text x="0" y="-10" text-anchor="middle" class="h">N</text>
+      <path class="thin" d="M0 70 L-15.7 2" style="stroke-dasharray:3 3"/>
+      <text x="-22" y="2" text-anchor="end" class="m">MN 13° W</text>
+    </g>
+    <!-- scale -->
+    <g transform="translate(740 300)">
+      <path class="ink" d="M0 0 h120 M0 -5 v10 M60 -5 v10 M120 -5 v10"/>
+      <text x="0" y="20" text-anchor="middle">0</text><text x="60" y="20" text-anchor="middle">1</text><text x="120" y="20" text-anchor="middle">2 m</text>
+    </g>
+  </svg>

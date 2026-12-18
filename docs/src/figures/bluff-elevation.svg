@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="700" viewBox="0 0 900 700" role="img" aria-label="Elevation looking west. A 2.5 m galvanized mast stands in a tripod whose apex clamp is at 1.2 m and whose legs reach 1.0 m out to screw-in earth anchors 0.6 m deep. The ATMOS 41 Gen 2 sits on the mast top, head about 2.5 to 2.8 m. A 0.5 m antenna arm at 1.9 m on the north side carries a 915 MHz antenna. A 10 W panel on the south face spans 0.85 to 1.16 m at 60 degrees. The enclosure is on the north face at 0.55 to 0.80 m. A ground rod 2.4 m long is bonded to the mast. The DIY station stands to the right with its radiation shield at 1.5 m and anemometer at 2.5 m.">
+<style>
+svg{--bg:#fbfbf2;--ink:#13242e;--mute:#4b5d66;--sea:#bfe3ee;--land:#f1efd9;--land2:#dcd7b4;--sky:#eef7fa;--brown:#a8551b;--route:#d6127e;--pwr:#c07a00;--card:#ffffff;--rule:#d9d6c2;--steel:#7d8d95;--pv:#1d3f73}
+@media (prefers-color-scheme: dark){svg{--bg:#0d1c24;--ink:#e4eef2;--mute:#9fb4bd;--sea:#123544;--land:#1d2a22;--land2:#2a3a2f;--sky:#0f2530;--brown:#e08a4a;--route:#ff5fb0;--pwr:#f2b440;--card:#13303c;--rule:#24424f;--steel:#9fb0b8;--pv:#4d7fc4}}
+
+
+.fig{background:var(--card);border:1px solid var(--rule);border-radius:6px;padding:10px;margin-top:10px}
+
+
+svg text{font-family:system-ui,sans-serif;fill:var(--ink);font-size:13px;paint-order:stroke;stroke:var(--card);stroke-width:4px}
+svg .t{font-size:14px;font-weight:600}
+svg .h{font-size:15px;font-weight:800}
+svg .m{fill:var(--mute)}
+svg .d{fill:var(--brown);font-weight:600}
+.land{fill:var(--land)}.land2{fill:var(--land2)}.sea{fill:var(--sea)}
+.ink{stroke:var(--ink);fill:none;stroke-width:1.6}
+.thin{stroke:var(--ink);fill:none;stroke-width:1}
+.steel{fill:var(--steel);stroke:var(--ink);stroke-width:1}
+.steelS{stroke:var(--steel);fill:none;stroke-width:5;stroke-linecap:round}
+.dim{stroke:var(--brown);fill:none;stroke-width:1.2}
+.lead{stroke:var(--mute);fill:none;stroke-width:1}
+.sig{stroke:var(--route);fill:none;stroke-width:2.2}
+.sigD{stroke:var(--route);fill:none;stroke-width:2.2;stroke-dasharray:7 5}
+.pwr{stroke:var(--pwr);fill:none;stroke-width:2.6}
+.gnd{stroke:var(--ink);fill:none;stroke-width:1.6;stroke-dasharray:4 3}
+.pv{fill:var(--pv);stroke:var(--ink);stroke-width:1}
+.box{fill:var(--card);stroke:var(--ink);stroke-width:1.4}
+.boxF{fill:var(--land);stroke:var(--ink);stroke-width:1.2}
+.cop{stroke:#b5651d;fill:none;stroke-width:3}
+.sector{fill:var(--route);fill-opacity:.12;stroke:var(--route);stroke-width:1;stroke-dasharray:4 4}
+
+</style>
+<rect width="100%" height="100%" style="fill:var(--card)"/>
+    <rect class="land" x="0" y="560" width="900" height="140"/>
+    <path class="ink" d="M0 560 H900"/>
+    <!-- bluff crest left with break -->
+    <path class="sea" d="M0 610 L60 610 L60 700 L0 700 Z"/>
+    <path class="ink" d="M60 560 L90 560 M60 560 L60 700"/>
+    <path class="thin" d="M100 548 l10 24 M112 548 l10 24"/>
+    <text class="m" x="16" y="548">crest</text>
+    <path class="dim" d="M60 528 H420 M60 520 v16 M420 520 v16"/>
+    <text class="d" x="70" y="520">3 m minimum (shortened)</text>
+    <!-- height scale -->
+    <g class="dim"><path d="M140 560 V110 M132 560 h16 M132 380 h16 M132 200 h16 M132 110 h16"/></g>
+    <text class="d" x="126" y="564" text-anchor="end">0</text>
+    <text class="d" x="126" y="384" text-anchor="end">1 m</text>
+    <text class="d" x="126" y="204" text-anchor="end">2 m</text>
+    <text class="d" x="126" y="114" text-anchor="end">2.5 m</text>
+    <!-- anchors -->
+    <g class="ink"><path d="M240 560 L240 668"/><path d="M600 560 L600 668"/></g>
+    <g class="thin"><path d="M232 640 l16 -6 M232 652 l16 -6 M232 664 l16 -6 M592 640 l16 -6 M592 652 l16 -6 M592 664 l16 -6"/></g>
+    <text x="252" y="660">earth anchor, 0.6 m</text>
+    <!-- tripod legs -->
+    <g class="steelS" style="stroke-width:6"><path d="M420 344 L240 560"/><path d="M420 344 L600 560"/></g>
+    <path d="M420 344 L470 560" style="stroke:var(--steel);stroke-width:4;stroke-dasharray:6 5;fill:none"/>
+    <rect x="410" y="336" width="20" height="14" class="steel"/>
+    <rect x="410" y="500" width="20" height="10" class="steel"/>
+    <path class="lead" d="M410 343 L300 320"/><text x="296" y="318" text-anchor="end">apex clamp, 1.2 m</text>
+    <path class="dim" d="M240 590 H600 M240 582 v16 M600 582 v16"/><text class="d" x="420" y="610" text-anchor="middle">2.0 m across (legs at 1.0 m radius)</text>
+    <!-- mast -->
+    <rect class="steel" x="415" y="110" width="10" height="450"/>
+    <rect class="steel" x="400" y="556" width="40" height="6"/>
+    <!-- ATMOS -->
+    <rect x="410" y="66" width="20" height="44" rx="3" style="fill:var(--card);stroke:var(--ink)"/>
+    <g class="thin"><path d="M406 80 h28 M406 88 h28 M406 96 h28"/></g>
+    <ellipse cx="420" cy="62" rx="20" ry="5" style="fill:var(--card);stroke:var(--ink)"/>
+    <ellipse cx="420" cy="58" rx="7" ry="3" style="fill:var(--sky);stroke:var(--ink)"/>
+    <path class="lead" d="M406 72 L392 56"/><text x="388" y="50" class="t" text-anchor="end">ATMOS 41 Gen 2, head 2.5 to 2.8 m</text>
+    <text x="388" y="66" class="m" text-anchor="end">level within 4.5°, N to true north</text>
+    <!-- antenna arm 1.9 m y=218, 0.5 m = 90 px north (right) -->
+    <path class="ink" style="stroke-width:3" d="M425 218 H515"/>
+    <path style="stroke:var(--ink);stroke-width:5;stroke-linecap:round" d="M515 218 V132"/>
+    <path class="lead" d="M519 150 L560 140"/><text x="564" y="138">915 MHz antenna on 0.5 m arm at 1.9 m</text>
+    <text x="564" y="154" class="m">tip below the ATMOS head</text>
+    <!-- panel south: top at (405, y 1.16=351), bottom (373, y 0.85=407) -->
+    <path style="stroke:var(--pv);stroke-width:7;stroke-linecap:butt" d="M405 351 L373 407"/>
+    <path class="thin" d="M415 360 L398 365 M415 395 L384 392"/>
+    <path class="lead" d="M372 390 L300 420"/><text x="296" y="418" text-anchor="end">10 W panel, faces south</text>
+    <text x="296" y="434" text-anchor="end" class="m">60° tilt, 0.85 to 1.16 m</text>
+    <path class="dim" d="M373 407 h40" style="stroke-dasharray:3 3"/>
+    <path class="dim" d="M350 407 A40 40 0 0 1 353 372"/>
+    <text class="d" x="340" y="392" text-anchor="end">60°</text>
+    <!-- enclosure north y 0.80=416 to 0.55=461 -->
+    <rect class="box" x="425" y="416" width="24" height="45"/>
+    <g class="thin"><path d="M430 461 v6 M437 461 v6 M444 461 v6"/></g>
+    <path class="lead" d="M449 438 L560 430"/><text x="564" y="428">enclosure, 0.55 to 0.80 m, north face</text>
+    <text x="564" y="444" class="m">bottom glands, vent, drip loops</text>
+    <!-- cables -->
+    <path class="sig" d="M426 110 C434 140 430 300 434 416"/>
+    <path class="pwr" d="M394 380 C410 420 420 440 425 450"/>
+    <path class="sig" d="M515 218 C520 300 470 360 445 416" style="stroke-dasharray:2 3"/>
+    <!-- ground rod -->
+    <path class="cop" d="M860 560 V690"/>
+    <path class="thin" d="M852 640 l16 -6 M852 648 l16 -6"/>
+    <path class="cop" style="stroke-width:2" d="M420 545 Q640 580 860 566"/>
+    <text x="848" y="650" text-anchor="end">ground rod, 2.4 m (shortened)</text>
+    <text x="848" y="666" text-anchor="end" class="m">#6 AWG bare copper to mast clamp</text>
+    <!-- DIY station right -->
+    <rect class="steel" x="796" y="110" width="8" height="450"/>
+    <g class="ink"><path d="M800 104 V110 M786 104 H814"/></g>
+    <circle cx="786" cy="104" r="5" class="thin"/><circle cx="814" cy="104" r="5" class="thin"/>
+    <g><rect x="786" y="290" width="28" height="5" class="steel"/><rect x="786" y="299" width="28" height="5" class="steel"/><rect x="786" y="308" width="28" height="5" class="steel"/><rect x="786" y="317" width="28" height="5" class="steel"/></g>
+    <path class="ink" d="M804 344 H846"/><rect x="836" y="324" width="16" height="20" style="fill:var(--card);stroke:var(--ink)"/>
+    <text x="800" y="58" text-anchor="middle" class="t">DIY station</text>
+    <text x="760" y="300" text-anchor="end">shield, 1.5 to 1.6 m</text>
+    <text x="856" y="364" text-anchor="end" class="m">rain gauge, 1.2 m</text>
+    <text x="760" y="114" text-anchor="end" class="m">cups and vane, 2.5 m</text>
+    <text x="800" y="76" text-anchor="middle" class="m">2.5 m NE, drawn offset</text>
+  </svg>

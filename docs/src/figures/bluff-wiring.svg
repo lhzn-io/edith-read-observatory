@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="470" viewBox="0 0 560 470" role="img" aria-label="Wiring schematic. The 10 W panel feeds the charge controller through a 2 A fuse; the controller charges the AGM battery through a 2 A fuse; the controller load output feeds the 5 V buck through a 1 A fuse. The 5 V rail powers the ATMOS and the ESP32. The ATMOS SDI-12 line passes a surge protector and a level shifter to the ESP32. The DIY station connects through its own surge protector. The antenna coax passes an N arrestor to the RFM95W. All grounds meet at the ground bar, bonded with the mast to the ground rod.">
+<style>
+svg{--bg:#fbfbf2;--ink:#13242e;--mute:#4b5d66;--sea:#bfe3ee;--land:#f1efd9;--land2:#dcd7b4;--sky:#eef7fa;--brown:#a8551b;--route:#d6127e;--pwr:#c07a00;--card:#ffffff;--rule:#d9d6c2;--steel:#7d8d95;--pv:#1d3f73}
+@media (prefers-color-scheme: dark){svg{--bg:#0d1c24;--ink:#e4eef2;--mute:#9fb4bd;--sea:#123544;--land:#1d2a22;--land2:#2a3a2f;--sky:#0f2530;--brown:#e08a4a;--route:#ff5fb0;--pwr:#f2b440;--card:#13303c;--rule:#24424f;--steel:#9fb0b8;--pv:#4d7fc4}}
+
+
+.fig{background:var(--card);border:1px solid var(--rule);border-radius:6px;padding:10px;margin-top:10px}
+
+
+svg text{font-family:system-ui,sans-serif;fill:var(--ink);font-size:13px;paint-order:stroke;stroke:var(--card);stroke-width:4px}
+svg .t{font-size:14px;font-weight:600}
+svg .h{font-size:15px;font-weight:800}
+svg .m{fill:var(--mute)}
+svg .d{fill:var(--brown);font-weight:600}
+.land{fill:var(--land)}.land2{fill:var(--land2)}.sea{fill:var(--sea)}
+.ink{stroke:var(--ink);fill:none;stroke-width:1.6}
+.thin{stroke:var(--ink);fill:none;stroke-width:1}
+.steel{fill:var(--steel);stroke:var(--ink);stroke-width:1}
+.steelS{stroke:var(--steel);fill:none;stroke-width:5;stroke-linecap:round}
+.dim{stroke:var(--brown);fill:none;stroke-width:1.2}
+.lead{stroke:var(--mute);fill:none;stroke-width:1}
+.sig{stroke:var(--route);fill:none;stroke-width:2.2}
+.sigD{stroke:var(--route);fill:none;stroke-width:2.2;stroke-dasharray:7 5}
+.pwr{stroke:var(--pwr);fill:none;stroke-width:2.6}
+.gnd{stroke:var(--ink);fill:none;stroke-width:1.6;stroke-dasharray:4 3}
+.pv{fill:var(--pv);stroke:var(--ink);stroke-width:1}
+.box{fill:var(--card);stroke:var(--ink);stroke-width:1.4}
+.boxF{fill:var(--land);stroke:var(--ink);stroke-width:1.2}
+.cop{stroke:#b5651d;fill:none;stroke-width:3}
+.sector{fill:var(--route);fill-opacity:.12;stroke:var(--route);stroke-width:1;stroke-dasharray:4 4}
+
+</style>
+<rect width="100%" height="100%" style="fill:var(--card)"/>
+    <!-- blocks -->
+    <rect x="20" y="30" width="96" height="44" class="pv"/><text x="68" y="57" text-anchor="middle" style="fill:#fff;stroke:none" class="t">10 W panel</text>
+    <rect x="190" y="30" width="120" height="70" class="boxF"/><text x="250" y="60" text-anchor="middle" class="t">controller</text><text x="250" y="78" text-anchor="middle" class="m">PV / BAT / LOAD</text>
+    <rect x="20" y="150" width="96" height="50" class="boxF" style="fill:var(--steel)"/><text x="68" y="180" text-anchor="middle" class="t" style="stroke:none;fill:#13242e">AGM 12 V</text>
+    <rect x="380" y="30" width="96" height="44" class="boxF"/><text x="428" y="57" text-anchor="middle">5 V buck</text>
+    <rect x="380" y="150" width="160" height="70" class="boxF" style="fill:var(--sea)"/><text x="460" y="180" text-anchor="middle" class="t">ESP32-S2</text><text x="460" y="198" text-anchor="middle">RFM95W</text>
+    <rect x="190" y="150" width="120" height="44" class="boxF"/><text x="250" y="177" text-anchor="middle">level shifter</text>
+    <rect x="190" y="250" width="120" height="44" class="boxF"/><text x="250" y="277" text-anchor="middle">surge, SDI-12</text>
+    <rect x="20" y="300" width="96" height="60" class="boxF" style="fill:var(--card)"/><text x="68" y="326" text-anchor="middle" class="t">ATMOS</text><text x="68" y="344" text-anchor="middle" class="m">41 Gen 2</text>
+    <rect x="190" y="330" width="120" height="40" class="boxF"/><text x="250" y="355" text-anchor="middle">surge, DIY</text>
+    <rect x="380" y="270" width="96" height="40" class="boxF"/><text x="428" y="295" text-anchor="middle">N arrestor</text>
+    <rect x="20" y="400" width="96" height="40" class="boxF"/><text x="68" y="425" text-anchor="middle">DIY station</text>
+    <rect x="330" y="420" width="210" height="12" style="fill:#b5651d"/><text x="435" y="452" text-anchor="middle">ground bar to rod and mast</text>
+    <!-- power -->
+    <path class="pwr" d="M116 52 H190"/><text x="153" y="44" text-anchor="middle" class="d" style="fill:var(--pwr)">2 A</text>
+    <path class="pwr" d="M210 100 V125 H68 V150"/><text x="140" y="118" class="d" style="fill:var(--pwr)">2 A</text>
+    <path class="pwr" d="M310 52 H380"/><text x="345" y="44" text-anchor="middle" class="d" style="fill:var(--pwr)">1 A</text>
+    <path class="pwr" d="M476 52 H520 V150"/><text x="526" y="110" class="m">5 V</text>
+    <path class="pwr" d="M428 74 V140 H150 V318 H116"/>
+    <text x="124" y="310" class="m">5 V</text>
+    <!-- signal -->
+    <path class="sig" d="M116 330 H170 V272 H190"/>
+    <path class="sig" d="M250 250 V194"/>
+    <path class="sig" d="M310 172 H380"/><text x="345" y="164" text-anchor="middle" class="m">3.3 V</text>
+    <path class="sig" d="M116 420 H160 V350 H190"/>
+    <path class="sig" d="M310 350 H350 V220 H390"/>
+    <path class="sig" d="M476 290 H500 V220"/>
+    <text x="496" y="346" class="m" text-anchor="end">to antenna</text><path class="sig" d="M476 300 H500 V340" style="stroke-dasharray:6 4"/>
+    <!-- grounds -->
+    <path class="gnd" d="M100 200 V215 H340 V420"/>
+    <path class="gnd" d="M290 294 V310 H360 V420"/>
+    <path class="gnd" d="M290 370 V400 H380 V420"/>
+    <path class="gnd" d="M428 310 V420"/>
+  </svg>

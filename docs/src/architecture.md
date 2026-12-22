@@ -1,4 +1,4 @@
-# Edith Read Observatory: Architecture
+# Edith G. Read Coastal Observatory: Architecture
 
 **Status:** design draft, December 2026. The shore side is the winter 2026-27 work item; nothing is installed yet, and every installation depends on Westchester County Parks approval.
 

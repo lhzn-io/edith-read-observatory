@@ -7,7 +7,8 @@ Public design repository for a small coastal observatory on Long Island Sound, a
 * `README.md`: overview and links to the documents.
 * `docs/src/architecture.md`: systems, radio links, shore station, bluff point, weather siting, permissions, winter plan, open questions.
 * `docs/src/bluff-build.md`: bluff point mast, foundation, enclosure, wiring, energy budget, parts list, install sequence.
-* `docs/src/figures/*.svg`: six standalone drawings, embedded in the Markdown. Each SVG carries its own light and dark styles through `prefers-color-scheme`, because GitHub renders Markdown and SVG but not HTML. Keep text in the SVGs as `<text>` elements and colors in the embedded `<style>` block.
+* `docs/src/figures/*.svg`: six standalone drawings, embedded in the Markdown. Each SVG carries its own light and dark styles through `prefers-color-scheme`, because GitHub renders Markdown and SVG but not HTML. Keep text in the SVGs as `<text>` elements and colors in the embedded `<style>` block. All six share one stylesheet: change a color or type size in every file, not one.
+* `docs/src/figures/OFL-JosefinSans.txt`: license for the font embedded in the drawings, a Josefin Sans subset. The license reserves that name, so the subset is named "LHO Plate"; keep the new name and this file. The subset holds ASCII and `° ² ³ × · − ±` only.
 
 The root holds only `README.md`, `AGENTS.md`, `LICENSE` and an optional `CONTRIBUTING.md`; other documents go under `docs/src/`.
 

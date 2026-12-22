@@ -20,3 +20,7 @@ A small coastal observatory planned for the Edith Read Wildlife Sanctuary waterf
 
 * [Architecture](docs/src/architecture.md): systems, links, the shore station, the bluff point, weather siting, permissions, the winter plan and open questions.
 * [Bluff point build](docs/src/bluff-build.md): plan and elevation drawings, foundation options, wind loads, enclosure and wiring, energy budget, parts list and install sequence.
+
+## License
+
+Documents and drawings: [CC BY 4.0](LICENSE). The drawings embed a subset of Josefin Sans, renamed "LHO Plate", under the [SIL Open Font License 1.1](docs/src/figures/OFL-JosefinSans.txt).
